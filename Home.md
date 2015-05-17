@@ -33,6 +33,7 @@ Welcome to the QuantityTypes wiki!
 - [Units.NET](https://github.com/InitialForce/UnitsNet)
 - [Gu.Units](https://github.com/JohanLarsson/Gu.Units)
 - [Unit Class Library](https://bitbucket.org/Clearspan/unit-class-library/wiki/Home)
+- [CSUnits](https://github.com/cureos/csunits)
 
 #### Java
 
