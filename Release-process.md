@@ -1,7 +1,6 @@
 - [ ] check that all issues on release page are solved
 - [ ] check that the change log is up to date
-- [ ] check that all examples are working (if not, an issue should be created)
-- [ ] create release branch (gitflow)
-- [ ] test that packages are working (create simple net45 and netcoreapp1.1 projects, install packages)
-- [ ] tag and merge to master (gitflow)
-- [ ] push stable packages to nuget.org (use .nupkg artifacts from appveyor)
+- [ ] check that all examples are working
+- [ ] push pre-release tag `v5.0.0-preview001`
+- [ ] test that pre-release packages are working (create simple .NET and .NET projects, install packages)
+- [ ] push release tag `v5.0.0`
