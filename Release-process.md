@@ -3,4 +3,12 @@
 - [ ] check that all examples are working
 - [ ] push pre-release tag `v5.0.0-preview001`
 - [ ] test that pre-release packages are working (create simple .NET and .NET projects, install packages)
-- [ ] push release tag `v5.0.0`
+- [ ] create signed release tag `v5.0.0`
+
+
+## Sign and push tag
+
+```bash
+git tag -s v5.0.0
+git push --tags
+```
