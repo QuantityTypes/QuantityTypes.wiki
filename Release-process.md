@@ -14,3 +14,10 @@ Create signed tag and push to origin
 git tag -s v5.0.0
 git push --tags
 ```
+
+Configure default signing of commits and tags:
+
+```bash
+git config --global commit.gpgSign true
+git config --global tag.gpgSign true
+```
