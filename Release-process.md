@@ -6,7 +6,9 @@
 - [ ] create signed release tag `v5.0.0`
 
 
-## Sign and push tag
+## Git cheat sheet
+
+Create signed tag and push to origin
 
 ```bash
 git tag -s v5.0.0
